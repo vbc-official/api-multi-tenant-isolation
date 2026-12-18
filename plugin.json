@@ -1,0 +1,17 @@
+{
+  "name": "api-multi-tenant-isolation",
+  "displayName": "Multi-Tenant SaaS Request Scoping and Tenant Data Isolation (Phân tách Request và Cô lập Dữ liệu cho SaaS Multi-Tenant)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-multi-tenant-isolation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Multi-Tenant SaaS Request Scoping and Tenant Data Isolation | Phân tách Request và Cô lập Dữ liệu cho SaaS Multi-Tenant - Thiết kế backend SaaS multi-tenant bảo mật với ngữ cảnh tenant",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-multi-tenant-isolation (Phân tách Request và Cô lập Dữ liệu cho SaaS Multi-Tenant) to my current task",
+    "Validate inputs and checklist for api-multi-tenant-isolation"
+  ]
+}
